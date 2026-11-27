@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background: #ebf0de;
+  color: #222;
+}
+
+header {
+  text-align: center;
+  padding: 24px 16px 8px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+.subtitol {
+  margin: 6px 0 0;
+  font-style: italic;
+  color: #444;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.horari {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.horari caption {
+  caption-side: top;
+  padding: 10px;
+  font-weight: bold;
+  background: #ffc000;
+  border: 1px solid #333;
+  border-bottom: none;
+}
+
+.horari th,
+.horari td {
+  border: 1px solid #333;
+  padding: 14px 8px;
+  text-align: center;
+}
+
+.horari thead th {
+  background: #4bacc6;
+  color: #fff;
+  font-size: 1.05rem;
+}
+
+.horari tbody th {
+  background: #4bacc6;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.horari td {
+  font-weight: bold;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.horari td:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.4);
+}
+
+/* Colors per assignatura */
+.programacio { background: #ff66cc; }
+.bbdd        { background: #b3a2c7; }
+.marques     { background: #ff6b6b; }
+.entorns     { background: #92d050; }
+.sistemes    { background: #ffff66; }
+.fol         { background: #f0861a; color: #fff; }
+
+.pati td {
+  background: #ffc000;
+  letter-spacing: 6px;
+}
+
+.pati th {
+  background: #ffc000 !important;
+  color: #222 !important;
+}
+
+/* Llegenda */
+.llegenda {
+  margin-top: 24px;
+}
+
+.llegenda h2 {
+  font-size: 1.1rem;
+}
+
+.llegenda ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+.llegenda li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.llegenda span {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 1px solid #333;
+}
+
+footer {
+  text-align: center;
+  padding: 16px;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+/* Mòbil */
+@media (max-width: 700px) {
+  header h1 { font-size: 1.4rem; }
+
+  main { padding: 8px; }
+
+  .horari {
+    display: block;
+    overflow-x: auto;
+  }
+
+  .horari th,
+  .horari td {
+    padding: 10px 6px;
+    font-size: 0.85rem;
+  }
+}
